@@ -1,0 +1,1 @@
+passagemath-singular>=10.8
